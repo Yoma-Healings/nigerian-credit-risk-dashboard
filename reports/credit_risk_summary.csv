@@ -1,0 +1,15 @@
+Credit Risk KPI Metric,Value
+Total Loans Labelled GOOD,"3,416"
+Total Loans Labelled BAD,"952"
+GOOD Label Share (%),78.21%
+BAD Label Share (%),21.79%
+Total Principal for GOOD-Labelled Loans,"₦63,070,000.00"
+Total Principal for BAD-Labelled Loans,"₦14,720,000.00"
+Average Principal (GOOD Label),"₦18,463.11"
+Average Principal (BAD Label),"₦15,462.18"
+Average Expected Amount Due (GOOD Label),"₦21,940.50"
+Average Expected Amount Due (BAD Label),"₦18,806.17"
+Average Contractual Term (GOOD Label),29.3 Days
+Average Contractual Term (BAD Label),29.1 Days
+Average Current Loan Cycle (GOOD Label),5.35 cycles
+Average Current Loan Cycle (BAD Label),4.55 cycles
