@@ -13,6 +13,6 @@ I used Python, Pandas, NumPy, visualisation libraries and SQLite for data prepar
 
 The modelling and evaluation stage is still in progress, so I am not presenting the BAD label as a confirmed default/NPL measure or claiming a production-ready prediction system.
 
-Project repository: https://github.com/Yoma-Healings/Nigerian-credit-risk-analysis
+Project repository: https://github.com/Yoma-Healings/nigerian-credit-risk-dashboard
 
 #DataAnalytics #Python #SQL #Fintech #CreditRisk #PortfolioAnalytics
