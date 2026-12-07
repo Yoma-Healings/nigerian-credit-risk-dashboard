@@ -1,0 +1,18 @@
+I’ve been working on a Nigerian Credit Risk and Loan Portfolio Analysis project using the Data Science Nigeria Credit Risk Prediction dataset.
+
+The project brings together current-loan records, borrower demographics and previous-loan history to explore portfolio composition, data quality and patterns associated with the dataset's GOOD/BAD classification label.
+
+A few portfolio figures from the analysis:
+- 4,368 current-loan records examined.
+- 3,416 records labelled GOOD (78.21%).
+- 952 records labelled BAD (21.79%).
+- ₦77.79 million in recorded principal.
+- ₦92.85 million in expected contractual amounts due.
+
+I used Python, Pandas, NumPy, visualisation libraries and SQLite for data preparation, exploratory analysis and portfolio summaries. I have also started building a Scikit-learn preprocessing workflow.
+
+The modelling and evaluation stage is still in progress, so I am not presenting the BAD label as a confirmed default/NPL measure or claiming a production-ready prediction system.
+
+Project repository: https://github.com/Yoma-Healings/Nigerian-credit-risk-analysis
+
+#DataAnalytics #Python #SQL #Fintech #CreditRisk #PortfolioAnalytics
